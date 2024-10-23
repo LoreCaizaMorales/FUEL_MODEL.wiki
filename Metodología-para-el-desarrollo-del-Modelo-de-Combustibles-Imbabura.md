@@ -14,11 +14,11 @@ En este trabajo se describe una metodología para modelar combustibles forestale
 * Datos Sentinel-2
 * Datos Planet NICFI
 * Informacion Local 
- **Modelo digital del terreno 
- **Pendiente
- **Mapa de ecosistemas
- **Mapa de Land Use Cover
- *Mapa de vegetación
+    * Modelo digital del terreno 
+    * Pendiente del terreno
+    * Mapa de ecosistemas
+    * Mapa de Land Use Cover
+    * Mapa de vegetación
 
 ## Modelos preliminares
 ### Modelo de Elevación de vegetación
