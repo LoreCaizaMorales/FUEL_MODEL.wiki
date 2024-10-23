@@ -25,7 +25,6 @@ En este trabajo se describe una metodología para modelar combustibles forestale
 
 
 
-
 ### Modelo de Fracción de Cabida Cubierta
 
 
