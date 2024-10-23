@@ -21,7 +21,7 @@ En este trabajo se describe una metodología para modelar combustibles forestale
     * Mapa de vegetación
 
 ## Modelos preliminares
-### Modelo de Elevación de vegetación
+### [Modelo de elevación de la vegetación](https://github.com/LoreCaizaMorales/FUEL_MODEL.wiki.git)
 
 
 
